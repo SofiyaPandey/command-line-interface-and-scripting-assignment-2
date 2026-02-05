@@ -1,0 +1,8 @@
+Command: comm -23 <(sort /tmp/a.txt) <(sort /tmp/b.txt)
+Explanation: This command lists files present only in dirA by comparing directory contents.
+
+Command: comm -13 <(sort /tmp/a.txt) <(sort /tmp/b.txt)
+Explanation: This command lists files present only in dirB.
+
+Command: cmp -s dirA/file dirB/file
+Explanation: This command silently compares file contents to check whether they are identical.

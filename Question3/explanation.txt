@@ -1,0 +1,6 @@
+Command: chmod +x validate_results.sh
+Explanation: This command provides execute permission to the student result validation script.
+
+Command: ./validate_results.sh
+Explanation: The script read marks from marks.txt, identified students failing in exactly one subject and those passing all subjects, and displayed their counts.
+

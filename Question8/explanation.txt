@@ -1,0 +1,8 @@
+Command: mv "$file" "$dir/backup/" &
+Explanation: This command moves files to the backup directory while running in the background.
+
+Command: echo "PID $!"
+Explanation: This displays the process ID of the most recently started background process.
+
+Command: wait
+Explanation: This command waits for all background processes to complete before exiting the script.

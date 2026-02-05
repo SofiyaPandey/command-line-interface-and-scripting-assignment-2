@@ -1,0 +1,11 @@
+Command: chmod +x log_analyzer.sh
+Explanation: This command provides execute permission to the log analysis script.
+
+Command: ./log_analyzer.sh logfile.txt
+Explanation: The script analyzed the log file, counted INFO, WARNING, and ERROR messages, and displayed the most recent ERROR.
+
+Command: ls
+Explanation: This command was used to verify that the log summary report file was created successfully.
+
+Command: ./log_analyzer.sh
+Explanation: The script displayed an error message because the required argument was missing.

@@ -1,0 +1,5 @@
+Command: grep -E '^[a-zA-Z0-9_]+@[a-zA-Z]+\.com$' emails.txt | sort | uniq > valid.txt
+Explanation: This command extracted valid email addresses in the required format, sorted them, removed duplicates, and saved them to valid.txt.
+
+Command: grep -Ev '^[a-zA-Z0-9_]+@[a-zA-Z]+\.com$' emails.txt > invalid.txt
+Explanation: This command filtered out email addresses that do not match the valid format and stored them in invalid.txt.

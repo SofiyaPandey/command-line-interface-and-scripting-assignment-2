@@ -1,0 +1,8 @@
+Command: grep -E '^[aeiou]+$' words.txt
+Explanation: This command extracts words containing only vowels.
+
+Command: grep -E '^[^aeiou]+$' words.txt
+Explanation: This command extracts words containing only consonants.
+
+Command: grep -E '^[^aeiou][a-z]*[aeiou][a-z]*$' words.txt
+Explanation: This command extracts words starting with a consonant and containing both vowels and consonants.

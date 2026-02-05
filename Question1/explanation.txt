@@ -1,0 +1,8 @@
+Command: ./analyze.sh sample.txt
+Explanation: The script identified the argument as a file and displayed the number of lines, words, and characters using the wc command.
+
+Command: ./analyze.sh .
+Explanation: The script identified the argument as a directory and displayed the total number of files and the number of .txt files.
+
+Command: ./analyze.sh
+Explanation: The script displayed an error message because the required argument was not provided.
